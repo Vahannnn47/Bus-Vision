@@ -1,0 +1,32 @@
+# IDE / Editor files
+.idea/
+*.iml
+.vscode/
+
+# Build and runtime outputs
+build/
+*.class
+.gradle/
+**/build/
+**/.gradle/
+**/local.properties
+**/.kotlin/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+
+# Python / Backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+**/__pycache__/
+**/.venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
