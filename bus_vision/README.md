@@ -71,3 +71,7 @@ Notifications are sped up 30× for demos (`Config.DEMO_SPEEDUP`, set `1f` for re
 * Foreground service + location + FCM for trip notifications while the app is closed.
 * Auth, rate limiting and HTTPS on the backend; keep API keys on the server only.
 * Free-text stop search/autocomplete (real stops will be hundreds, not 13).
+
+---
+*Project maintained and configured for BusVision system.*
+
